@@ -1,0 +1,17 @@
+outcome,proxy,level_r,level_partial_r_given_gdp,level_n,longdiff_r,longdiff_partial_r_given_gdp,longdiff_n,longdiff_windows,within_r,within_partial_r_given_gdp,within_n,within_countries,within_years
+Life satisfaction (0–10),GDP per capita (2021 PPP $),0.813,,146,0.312,,136,2011–2013 to 2021–2023,0.272,,1681,149,2011–2023
+Life satisfaction (0–10),Primary energy per capita (kWh),0.765,-0.064,146,0.060,-0.175,136,2011–2013 to 2021–2023,0.083,-0.079,1681,149,2011–2023
+Life satisfaction (0–10),Electricity consumption per capita (kWh),0.763,0.001,146,0.309,0.184,136,2011–2013 to 2021–2023,0.284,0.186,1680,149,2011–2023
+Life satisfaction (0–10),Industry value added per capita (2015 US$),0.816,0.259,142,0.312,0.072,134,2011–2013 to 2021–2023,0.292,0.108,1650,144,2011–2023
+Adult literacy rate (%),GDP per capita (2021 PPP $),0.759,,107,-0.055,,85,2000–2006 to 2015–2022,-0.076,,934,102,1950–2023
+Adult literacy rate (%),Primary energy per capita (kWh),0.765,0.197,107,0.146,0.241,85,2000–2006 to 2015–2022,0.223,0.239,887,101,1975–2023
+Adult literacy rate (%),Electricity consumption per capita (kWh),0.816,0.458,107,0.248,0.344,85,2000–2006 to 2015–2022,0.222,0.269,764,94,1990–2023
+Adult literacy rate (%),Industry value added per capita (2015 US$),0.713,-0.063,106,0.056,0.214,82,2000–2006 to 2015–2022,0.137,0.161,836,95,1975–2023
+Annual hours per worker,GDP per capita (2021 PPP $),-0.164,,126,0.116,,65,2000–2004 to 2015–2019,0.150,,4821,127,1950–2023
+Annual hours per worker,Primary energy per capita (kWh),-0.100,0.169,126,0.038,-0.102,65,2000–2004 to 2015–2019,0.197,0.165,4362,127,1965–2023
+Annual hours per worker,Electricity consumption per capita (kWh),-0.127,0.069,126,0.127,0.059,65,2000–2004 to 2015–2019,0.171,0.073,2956,127,1990–2023
+Annual hours per worker,Industry value added per capita (2015 US$),-0.226,-0.136,124,0.181,0.199,64,2000–2004 to 2015–2019,0.197,0.130,3715,125,1960–2023
+Life expectancy at birth (years),GDP per capita (2021 PPP $),0.882,,151,0.248,,150,2000–2004 to 2015–2019,0.081,,9223,152,1950–2023
+Life expectancy at birth (years),Primary energy per capita (kWh),0.852,0.081,151,0.280,0.179,149,2000–2004 to 2015–2019,0.263,0.253,7137,152,1965–2023
+Life expectancy at birth (years),Electricity consumption per capita (kWh),0.878,0.319,151,0.283,0.211,150,2000–2004 to 2015–2019,0.185,0.137,3926,152,1990–2023
+Life expectancy at birth (years),Industry value added per capita (2015 US$),0.815,-0.229,147,0.294,0.130,139,2000–2004 to 2015–2019,0.097,0.027,6281,149,1960–2023

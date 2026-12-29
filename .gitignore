@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+draft_post.md
+# downloaded but not used by the scripts
+data/materials/
+data/pwt/pwt110.xlsx
+data/wdi/NY.GDP.MKTP.PP.KD.json
+data/wdi/SP.DYN.LE00.IN.json
+data/wdi/countries_meta.json

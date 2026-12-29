@@ -1,0 +1,5 @@
+indicator,level_r_log_2019,level_n,within_country_r_log,annual_growth_pearson,annual_growth_spearman,annual_n,decade_growth_pearson,decade_growth_spearman,decade_n
+Primary energy per capita (kWh),0.954,151,0.711,0.102,0.349,7094,0.535,0.521,631
+Electricity consumption per capita (kWh),0.935,151,0.604,0.278,0.387,3793,0.419,0.442,333
+Industry value added per capita,0.962,147,0.894,0.538,0.692,6198,0.797,0.805,531
+Manufacturing VA per capita,0.934,137,0.777,0.267,0.574,5547,0.630,0.670,469

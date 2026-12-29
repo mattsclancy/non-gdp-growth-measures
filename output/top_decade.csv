@@ -1,0 +1,49 @@
+series,country,start,end,cagr,rel_us_start,far
+GDP,Equatorial Guinea,1994,2004,0.2366,0.0291,True
+GDP,Bosnia and Herzegovina,1992,2002,0.1455,0.0216,True
+GDP,Azerbaijan,1999,2009,0.1431,0.0528,True
+GDP,Gabon,1966,1976,0.1375,0.2039,False
+GDP,Iraq,1991,2001,0.1189,0.0576,True
+GDP,Armenia,1997,2007,0.1154,0.0754,True
+GDP,Myanmar,1999,2009,0.1146,0.0227,True
+GDP,Botswana,1965,1975,0.1093,0.0287,True
+GDP,Rwanda,1994,2004,0.1054,0.0107,True
+GDP,Mali,1993,2003,0.1034,0.0166,True
+GDP,Oman,1973,1983,0.1021,0.2047,False
+GDP,China,2001,2011,0.0999,0.0929,True
+Primary energy,Oman,1965,1975,0.5848,,False
+Primary energy,Equatorial Guinea,1993,2003,0.4382,0.0499,True
+Primary energy,United Arab Emirates,1966,1976,0.2505,,False
+Primary energy,Afghanistan,2002,2012,0.2342,,False
+Primary energy,Lao PDR,2007,2017,0.2011,0.0636,True
+Primary energy,Qatar,1965,1975,0.1861,,False
+Primary energy,Benin,1999,2009,0.1835,0.0416,True
+Primary energy,Mauritania,1986,1996,0.1726,0.0941,True
+Primary energy,"Congo, Rep.",2003,2013,0.1691,0.0546,True
+Primary energy,Algeria,1972,1982,0.1497,0.2747,False
+Primary energy,Chad,2007,2017,0.1452,0.0350,True
+Primary energy,West Bank and Gaza,1997,2007,0.1412,0.0774,True
+Electricity consumption,Equatorial Guinea,2005,2015,0.2382,0.3861,False
+Electricity consumption,Cambodia,2005,2015,0.1903,0.0422,True
+Electricity consumption,Guinea,2011,2021,0.1780,0.0348,True
+Electricity consumption,Lao PDR,2004,2014,0.1729,0.0489,True
+Electricity consumption,Timor-Leste,2006,2016,0.1663,,False
+Electricity consumption,Afghanistan,2004,2014,0.1467,,False
+Electricity consumption,Sierra Leone,2008,2018,0.1338,0.0221,True
+Electricity consumption,Mozambique,2000,2010,0.1289,0.0166,True
+Electricity consumption,Viet Nam,2000,2010,0.1234,0.0495,True
+Electricity consumption,Guinea-Bissau,2013,2023,0.1216,0.0258,True
+Electricity consumption,Lesotho,2000,2010,0.1191,0.0469,True
+Electricity consumption,China,2001,2011,0.1168,0.0929,True
+Industry value added,Botswana,1963,1973,0.2976,0.0314,True
+Industry value added,Myanmar,2000,2010,0.2283,0.0214,True
+Industry value added,Djibouti,2014,2024,0.2076,0.0625,True
+Industry value added,Liberia,2003,2013,0.1978,0.0114,True
+Industry value added,Timor-Leste,2006,2016,0.1892,,False
+Industry value added,Iraq,1991,2001,0.1839,0.0576,True
+Industry value added,Honduras,1989,1999,0.1775,0.0800,True
+Industry value added,Azerbaijan,2000,2010,0.1716,0.0569,True
+Industry value added,"Korea, Rep.",1964,1974,0.1596,0.0714,True
+Industry value added,Mozambique,1994,2004,0.1489,0.0176,True
+Industry value added,Ethiopia,2009,2019,0.1436,0.0186,True
+Industry value added,Lesotho,1986,1996,0.1416,0.0458,True

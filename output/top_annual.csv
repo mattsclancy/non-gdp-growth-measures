@@ -1,0 +1,61 @@
+series,country,year,g,far,new_high
+GDP,Liberia,1997,0.9083,True,False
+GDP,Equatorial Guinea,1997,0.8786,True,True
+GDP,Lebanon,1977,0.8091,True,False
+GDP,Rwanda,1995,0.5984,True,False
+GDP,Equatorial Guinea,2001,0.5740,False,True
+GDP,Zimbabwe,2009,0.5730,True,False
+GDP,Mauritania,1964,0.5186,True,True
+GDP,Kuwait,1992,0.5110,False,False
+GDP,Iraq,2004,0.4983,True,False
+GDP,Bosnia and Herzegovina,1996,0.4785,True,True
+GDP,Iraq,1996,0.4494,True,False
+GDP,Lebanon,1984,0.4183,False,False
+GDP,Iraq,1993,0.4161,True,False
+GDP,Gabon,1974,0.3654,False,True
+GDP,Lebanon,1991,0.3542,True,False
+Primary energy,Oman,1971,15.0824,False,False
+Primary energy,Equatorial Guinea,2002,13.5516,False,False
+Primary energy,United Arab Emirates,1967,4.7399,False,True
+Primary energy,Oman,1967,3.3295,False,True
+Primary energy,Equatorial Guinea,2000,2.9000,True,False
+Primary energy,Equatorial Guinea,2005,2.4666,False,False
+Primary energy,Mauritania,1992,2.1462,True,False
+Primary energy,Qatar,1968,1.8090,False,True
+Primary energy,Cambodia,1995,1.7368,True,False
+Primary energy,Benin,2000,1.5873,True,False
+Primary energy,Qatar,1979,1.3392,False,False
+Primary energy,Lao PDR,2000,1.2700,True,False
+Primary energy,Djibouti,1989,1.1758,True,False
+Primary energy,Chad,1990,1.0388,True,False
+Primary energy,Rwanda,1981,0.9591,True,True
+Electricity consumption,Sierra Leone,2010,1.2707,True,False
+Electricity consumption,Timor-Leste,2013,1.1849,False,False
+Electricity consumption,Mozambique,2001,0.9655,True,True
+Electricity consumption,Guinea-Bissau,2015,0.9492,True,False
+Electricity consumption,Togo,2014,0.8200,True,False
+Electricity consumption,Equatorial Guinea,2012,0.7281,False,True
+Electricity consumption,Togo,2016,0.6432,True,False
+Electricity consumption,"Yemen, Rep.",2023,0.6397,True,False
+Electricity consumption,Lao PDR,2005,0.5903,True,False
+Electricity consumption,Guinea,2015,0.5655,True,False
+Electricity consumption,"Congo, Rep.",2015,0.5363,True,False
+Electricity consumption,Liberia,2023,0.5300,True,False
+Electricity consumption,Equatorial Guinea,2013,0.5124,False,True
+Electricity consumption,Burkina Faso,2018,0.4903,True,True
+Electricity consumption,Equatorial Guinea,2008,0.4697,False,True
+Industry value added,Syrian Arab Republic,2020,3.6675,True,False
+Industry value added,Iraq,1990,1.9243,False,False
+Industry value added,Libya,2012,1.6930,False,False
+Industry value added,Timor-Leste,2019,1.3882,False,False
+Industry value added,Central African Republic,1980,1.3199,True,False
+Industry value added,South Sudan,2014,1.1588,True,False
+Industry value added,Timor-Leste,2020,1.1408,False,True
+Industry value added,Botswana,1969,1.1291,True,False
+Industry value added,Iraq,1997,1.0494,True,False
+Industry value added,Timor-Leste,2008,0.9386,False,False
+Industry value added,Liberia,2004,0.9347,True,False
+Industry value added,Sierra Leone,1990,0.8781,True,False
+Industry value added,"Congo, Dem. Rep.",2011,0.8439,True,False
+Industry value added,Rwanda,1995,0.7764,True,False
+Industry value added,Djibouti,2018,0.7354,True,True
